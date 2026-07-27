@@ -110,9 +110,7 @@ matrices, end-effector path tracing, and workspace visualization.
 ---
 
 ## Folder Structure
-├── fusion360/ # Fusion 360 design files (.f3d)
-├── stl/ # 3D printable STL files
-├── step/ # STEP files for CAD interchange
+├── step file/ # Fusion 360 design files (.f3d)
 ├── images/ # Renders and analysis screenshots
 └── demo/ # Animation and simulation videos
 
