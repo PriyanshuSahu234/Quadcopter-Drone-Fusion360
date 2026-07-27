@@ -12,7 +12,7 @@ Center of Artificial Intelligence and Robotics (C.A.I.R), IIT Mandi.
 
 ## Demo
 
-![Drone Full Render](images/drone_full_render.png)
+![Drone Full Render](image/drone_full_render.png)
 
 ---
 
@@ -38,7 +38,7 @@ and translation.
 
 ## Tilting Shaft Mechanism
 
-![Tilting Shaft](images/tilting_shaft_mechanism.png)
+![Tilting Shaft](image/tilting_shaft_mechanism.png)
 
 The mechanism is integrated into each arm and allows the motor to 
 pivot about a horizontal axis. Key components:
@@ -74,13 +74,13 @@ All critical components were validated using Fusion 360 simulation tools.
 
 ### Static Analysis Results
 
-![Safety Factor](images/safety_factor_analysis.png)
+![Safety Factor](image/safety_factor_analysis.png)
 *Safety Factor — Min: 0.00, Max: 8.00*
 
-![Von Mises Stress](images/von_mises_stress.png)
+![Von Mises Stress](image/von_mises_stress.png)
 *Von Mises Stress — Max: 0.521 MPa (well below yield strength)*
 
-![Displacement](images/displacement_analysis.png)
+![Displacement](image/displacement_analysis.png)
 *Total Displacement — Max: 0.001 mm (negligible deformation)*
 
 ### Modal Analysis
